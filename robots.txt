@@ -1,12 +1,36 @@
-# robots.txt for tdmy2011.github.io
+# robots.txt — yigeworks.com
+# 2026-12-04 重写：统一指向主域名，修复旧版指向 tdmy2011.github.io 的重复内容问题
 
 User-agent: *
 Allow: /
-Disallow: /*.json$
-
-# Sitemap
-Sitemap: https://tdmy2011.github.io/sitemap.xml
-
-# 禁止爬取内部/草稿文件
 Disallow: /*_draft*
 Disallow: /tmp/
+Disallow: /*.json$
+
+# --- 生成式引擎（GEO）：显式放行，让 AI 能读、能引用 ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# Sitemap（必须用主域名，不能用 github.io 子域）
+Sitemap: https://yigeworks.com/sitemap.xml
