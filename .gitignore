@@ -1,8 +1,10 @@
 venv/
+# 环境变量：仅允许提交模板
+.env*
+!.env.example
 __pycache__/
 *.pyc
 *.pyo
 staticfiles/
 *.sqlite3
-.env
 *.tar.gz
